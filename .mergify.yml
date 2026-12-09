@@ -8,9 +8,9 @@ pull_request_rules:
   - name: automatically merge Scala Steward PRs on CI success
     conditions:
       - author=scala-steward
-      - "status-success=scalafmt (adopt@1.11, 2.13.8)"
-      - "status-success=Scala 2.12.15, Java adopt@1.11 "
-      - "status-success=Scala 2.13.8, Java adopt@1.11"
+      - "check-success=scalafmt (adopt@1.11, 2.13.8)"
+      - "check-success=Scala 2.12.15, Java adopt@1.11 "
+      - "check-success=Scala 2.13.8, Java adopt@1.11"
     actions:
       merge:
         method: merge
